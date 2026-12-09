@@ -5,7 +5,8 @@ const express = require('express');
 const uuid = require('uuid');
 const app = express();
 const DB = require('./database.js');
-const { peerProxy } = require('./peerProxy.js');
+const { peerProxy, broadcast } = require('./peerProxy.js');
+
 
 const authCookieName = 'token';
 const TUTOR_EMAIL = 'bensfakeemail@outlook.com';
@@ -118,7 +119,11 @@ apiRouter.post('/booking', async (req, res) => {
   await DB.updateTutorDays(tutorId, tutor.days);
 
   const booking = { tutorId, dayId, time, contactInfo };
+  const data = { tutorId, dayId, time };
   await DB.addBooking(booking);
+  
+  broadcast({ type: 'booking', data: data });
+
 
   res.send(booking);
 });
