@@ -81,11 +81,9 @@ export function Payment({ tutor, slot, contactInfo, onPaid, onLogout, user }) {
                 </nav>
             </header>
             <main className="payment-main">
-                {/* This message below saying "Monday Sep 22 at 1:00pm with Ben 1 hour", will be dynamic and based on the tutor, time selected, and date */}
                 <p className="booking-summary">{slotDay} at {slotTime} with {tutorName} 1 hour</p>
                 <h1 className="payment-h1">Pay with <span className="title-italics">Venmo</span></h1>
                 <p className="intro-text">Scan the code with your phone's camera, send the amount below, then tap I paid.</p>
-                {/* DATABASE DATA PLACEHOLDER. The image displaying the venmo qr code will eventually be pulled from the database for the venmo of the correct tutor rather than being hard coded.*/}
                 <div className="card payment-card">
                     <img src="QRcode.png" className="qr-code" alt="qr code for @ben-tutoring" />
                     <p className="money-amount">$60</p>

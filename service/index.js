@@ -11,12 +11,8 @@ const { peerProxy, broadcast } = require('./peerProxy.js');
 const authCookieName = 'token';
 const TUTOR_EMAIL = 'bensfakeemail@outlook.com';
 
-let users = [];
-let bookings = [];
-let tutors = [{ id: 1, name: 'Ben', score: 1390, test: 'SAT', image: '/suitimage.jpg', days: [{ id: 1, day: 'Wed', date: 28, title: 'Wednesday, October 28', times: ['9:00 AM', '1:00 PM', '2:00 PM', '6:00 PM'] }] },
-{ id: 2, name: 'Matt', score: 34, test: 'ACT', image: '/suitimage.jpg', days: [{ id: 2, day: 'Thu', date: 29, title: 'Thursday, October 29', times: ['9:00 AM', '10:00 AM', '1:00 PM', '4:00 PM'] }] }
 
-];
+
 
 const port = process.argv.length > 2 ? process.argv[2] : 4000;
 

@@ -68,7 +68,6 @@ export function Times({ tutor, onSelectSlot, onLogout, user }) {
                 </nav>
             </header>
             <main className="times-main">
-                {/* This message below saying "with Ben 1 hour", will be dynamic and based on the tutor and the amount of time selected */}
                 <p className="booking-summary">With {tutorName} 1 hour</p>
                 <h1 className="times-h1">Select a <span className="title-italics">time</span></h1>
                 <ul className="day-list">
@@ -80,7 +79,6 @@ export function Times({ tutor, onSelectSlot, onLogout, user }) {
                 </ul>
                 {chosenDay && <h2 className="day-header">{chosenDay.title}</h2>}
                 <p className="open-count">{numTimes} {time} open</p>
-                {/* DATABASE DATA PLACEHOLDER. All of these times will be eventually available times for the tutor that are fetched from the database. */}
                 {chosenDay && <ul className="slot-list">
                     {chosenDay.times.map((time) =>
                         <li key={time}>
@@ -94,7 +92,6 @@ export function Times({ tutor, onSelectSlot, onLogout, user }) {
                     <p className="tutor-contact-message">60 minutes with {tutorName}</p>
                     <Link to={linkString} className="btn btn-primary rounded-pill book-button-space" onClick={() => onSelectSlot({ dayId: chosenDay.id, day: chosenDay.title, time: selectedTime })
                     }>Continue</Link>
-                    {/* This eventually won't be present all of the time, but is a dynamic message that will appear at the bottom after a time is selected. */}
                 </div>}
 
             </main>
