@@ -95,3 +95,13 @@ For this deliverable I:
 * Completed prerequisites for deliverable including all of the readings.
 * Made all my back end functions query my Mongo Database rather than data structures in memory. This includes storing tutors in a tutor collection, storing users in a user collection, fetching users from collection both by token and by email, Updating user to remove authentication, adding bookings, updating available tutor times, fetching all tutors in collection for tutor page, fetching tutor by Id, and everything necessary for my application. These Database queries are called by my back end functions in index.js and the queries themselves are in database.js.
 * My startup domain is available at [startup.benstutors.com](https://startup.benstutors.com/)
+
+## Websocket Deliverable
+For this deliverable I:
+* Completed the prerequisites for the deliverable including the readings and deploying Simon
+* Backend listens for websocket connection. Server is handed to peer proxy to upgrade to websocket connection from normal http.
+* Front end makes Websocket connection in bookingNotifier.js.
+* When POST /booking endpoint is hit on server, users on time page with websocket connection get an updated front end with the new available times. Server sends back data object which has day, time, and tutor which is necessary information to update front end.
+* Available times for tutors now update in real time without having to refresh the page
+* My startup domain is available at [startup.benstutors.com](https://startup.benstutors.com/)
+* I am now done! My full stack web application is now complete.

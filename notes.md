@@ -36,3 +36,9 @@
 * I learned of the difference between mySQL and a Mongo Database. 
 * Mongo Databases are flexible in shape and data lives in collections which are JSON like objects whereas mySQL has data organized into tables
 * Mongo is often better when wanting rapid development and having data that is not very connected
+
+## Websocket
+* I learned of the difference between http and websockets
+* Http listens for requests and send back responses. Websockets establish an open connection to the server can send information to the browser unprompted
+* Backend must accept websocket connection and front end listens for data sent from websockets
+* Websockets makes it possible for multiple clients to have their browsers updated in real time
