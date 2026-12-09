@@ -98,7 +98,7 @@ For this deliverable I:
 
 ## Websocket Deliverable
 For this deliverable I:
-* Completed the prerequisites for the deliverable including the readings and deploying Simon
+* Completed the prerequisites for the deliverable including the readings and deploying Simon.
 * Backend listens for websocket connection. Server is handed to peer proxy to upgrade to websocket connection from normal http.
 * Front end makes Websocket connection in bookingNotifier.js.
 * When POST /booking endpoint is hit on server, users on time page with websocket connection get an updated front end with the new available times. Server sends back data object which has day, time, and tutor which is necessary information to update front end.
