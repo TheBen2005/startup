@@ -3,7 +3,7 @@ import React from 'react';
 import './times.css';
 import { NavLink, Link } from 'react-router-dom';
 import { getDays } from '../functions/getdays';
-import { bookingNotifier } from '../functions/bookingNotifer';
+import { bookingNotifier } from '../functions/bookingNotifier';
 
 
 
@@ -28,6 +28,9 @@ export function Times({ tutor, onSelectSlot, onLogout, user }) {
 
     React.useEffect(() => {
         const unsubscribe = bookingNotifier((booking) => {
+            if(tutor?.id !== booking.tutorId) {
+                return;
+            }
             setDays((currentDays) => currentDays.map((day) =>
                 day.id === booking.dayId
                     ? { ...day, times: day.times.filter((t) => t !== booking.time) }
