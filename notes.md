@@ -42,3 +42,4 @@
 * Http listens for requests and send back responses. Websockets establish an open connection to the server can send information to the browser unprompted
 * Backend must accept websocket connection and front end listens for data sent from websockets
 * Websockets makes it possible for multiple clients to have their browsers updated in real time
+* Websocket connections upgrade from normal http to websockets
